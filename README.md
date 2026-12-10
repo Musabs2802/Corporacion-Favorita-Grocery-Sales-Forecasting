@@ -39,4 +39,5 @@ Practice exam = the 16 days from 26/07/2017 (a Wednesday, like the real test) to
 | 14-day average (plain units) | 0.6177 | |
 | 14-day average (log1p) | 0.5931 | |
 | 28-day average (log1p) | 0.5859 | |
-| 28-day average (log1p) + shop weekday pattern | **0.5788** | |
+| 28-day average (log1p) + shop weekday pattern | 0.5788 | |
+| LightGBM, 16 models (one per day ahead), 49 features, 8 weekly cut-offs | **0.5300** | |

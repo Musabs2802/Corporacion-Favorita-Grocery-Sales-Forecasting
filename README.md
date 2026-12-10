@@ -27,7 +27,10 @@ python -m src.check_setup        # checks packages and data files
 ```
 Download the data from the [Kaggle competition page](https://www.kaggle.com/c/favorita-grocery-sales-forecasting/data) into `data/`.
 
+## Validation
+Practice exam = the 16 days from 26/07/2017 (a Wednesday, like the real test) to 10/08/2017, every store × product (zeros included). Models may only learn from data before 26/07/2017.
+
 ## Results
 | Model | Validation score (lower is better) | Kaggle private score |
 |---|---|---|
-| _coming soon_ | | |
+| Predict 0 everywhere | 1.3527 | |

@@ -34,3 +34,9 @@ Practice exam = the 16 days from 26/07/2017 (a Wednesday, like the real test) to
 | Model | Validation score (lower is better) | Kaggle private score |
 |---|---|---|
 | Predict 0 everywhere | 1.3527 | |
+| Predict 1 everywhere | 1.0636 | |
+| Repeat last known day | 0.7585 | |
+| 14-day average (plain units) | 0.6177 | |
+| 14-day average (log1p) | 0.5931 | |
+| 28-day average (log1p) | 0.5859 | |
+| 28-day average (log1p) + shop weekday pattern | **0.5788** | |

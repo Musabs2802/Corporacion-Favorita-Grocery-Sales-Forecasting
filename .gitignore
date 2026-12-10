@@ -1,2 +1,13 @@
+# Python virtual environment (each person creates their own)
 .venv/
+
+# Data is too big for GitHub (train.csv alone is 5 GB)
 data/
+
+# Files Python and Jupyter create automatically
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Kaggle submission files we generate
+submissions/

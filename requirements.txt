@@ -1,0 +1,8 @@
+pandas==3.1.2        # tables of data (like Excel in Python)
+numpy==2.5.5         # fast math on arrays of numbers
+pyarrow==26.0.1      # lets pandas read/write the fast "parquet" file format
+matplotlib==3.11.2   # charts
+seaborn==0.13.2      # nicer charts, built on matplotlib
+scikit-learn==1.10.0 # general machine-learning helpers
+lightgbm==4.7.0      # the model we will train in Step 6
+ipykernel==7.4.0     # lets VS Code run Jupyter notebooks with our .venv

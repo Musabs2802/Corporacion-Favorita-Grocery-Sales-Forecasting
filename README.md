@@ -1,0 +1,33 @@
+# Grocery Sales Forecasting — Corporación Favorita (Kaggle)
+
+Forecasting daily unit sales for ~3,900 products across 54 stores of an Ecuadorian supermarket chain, 16 days ahead.
+
+> 🚧 Work in progress — this README grows as the project progresses.
+
+## The problem
+- **Data:** 125 million rows of daily sales from 01/01/2013 to 15/08/2017.
+- **Goal:** predict unit sales for every store × product × day from 16/08/2017 to 31/08/2017 (3.37 million predictions).
+- **Metric:** NWRMSLE — an error measured on a log scale (so relative mistakes matter), with perishable items weighted 1.25×.
+
+## Project structure
+```
+data/               Kaggle CSV files (not in git — download from Kaggle)
+data/processed/     cleaned, faster files created by the code
+notebooks/          step-by-step analysis and experiments
+src/                reusable Python code
+reports/figures/    charts used in this README
+```
+
+## How to run
+```bash
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+python -m src.check_setup        # checks packages and data files
+```
+Download the data from the [Kaggle competition page](https://www.kaggle.com/c/favorita-grocery-sales-forecasting/data) into `data/`.
+
+## Results
+| Model | Validation score (lower is better) | Kaggle private score |
+|---|---|---|
+| _coming soon_ | | |

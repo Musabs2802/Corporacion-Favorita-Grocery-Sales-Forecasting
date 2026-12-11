@@ -40,4 +40,18 @@ Practice exam = the 16 days from 26/07/2017 (a Wednesday, like the real test) to
 | 14-day average (log1p) | 0.5931 | |
 | 28-day average (log1p) | 0.5859 | |
 | 28-day average (log1p) + shop weekday pattern | 0.5788 | |
-| LightGBM, 16 models (one per day ahead), 49 features, 8 weekly cut-offs | **0.5300** | |
+| LightGBM, 16 models (one per day ahead), 49 features, 8 weekly cut-offs | 0.5300 | |
+| + 16 weekly cut-offs + shop×family and product-weekday features (58 features) | **0.5269** | |
+
+## Experiments
+Every experiment changes one thing and is logged in [reports/experiment_log.csv](reports/experiment_log.csv).
+
+| Idea | Change vs 0.5300 | Kept? |
+|---|---|---|
+| 16 weekly cut-offs instead of 8 (2× training examples) | −0.0024 | ✅ |
+| Product weekday pattern across all shops | −0.0005 (borderline) | ✅ in combination |
+| Shop × family recent sales | −0.0001 (same as seed noise) | ✅ in combination |
+| Day-of-month (payday) feature | +0.0039 (8 cut-offs), +0.0016 (16 cut-offs) | ❌ |
+| Forcing 0 for products with no history | ~0 (model already predicts ≈0) | ❌ not needed |
+
+**What didn't work, and why:** the payday effect is real in the data, but with weekly cut-offs each per-day model sees each day of the month only once or twice, so the feature lets the model memorize single dates (overfitting) instead of learning a payday rule.

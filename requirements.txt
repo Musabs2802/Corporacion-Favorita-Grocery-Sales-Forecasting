@@ -6,3 +6,5 @@ seaborn==0.13.2      # nicer charts, built on matplotlib
 scikit-learn==1.10.0 # general machine-learning helpers
 lightgbm==4.7.0      # the model we will train in Step 6
 ipykernel==7.4.0     # lets VS Code run Jupyter notebooks with our .venv
+kaggle==2.2.5        # command-line tool to submit to Kaggle (token read from the environment)
+six==1.17.0           # needed by kaggle

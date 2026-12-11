@@ -7,3 +7,4 @@ when,experiment,extra_clues,n_cutoffs,learning_rate,num_leaves,seed,n_features,t
 10/12/2026 17:18,"Reference, other seed",-,8,0.1,31,7,49,510,0.5299,6.1,noise check: only the random seed changes
 10/12/2026 17:32,16 cut-offs + shop x family + product weekday,shop_family+item_weekday,16,0.1,31,default,58,672,0.5269,13.4,combine round-1 winners
 10/12/2026 17:42,16 cut-offs + day of month,day_of_month,16,0.1,31,default,65,457,0.5292,10.0,was 8 cut-offs too few to learn paydays?
+11/12/2026 15:08,Final setup (practice run),shop_family+item_weekday,16,0.1,31,default,58,672,0.5269,24.6,Step 8: gives the tree counts

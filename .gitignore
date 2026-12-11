@@ -11,3 +11,7 @@ __pycache__/
 
 # Kaggle submission files we generate
 submissions/
+
+# Secrets (API tokens) - never upload these
+.env
+kaggle.json
